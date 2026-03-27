@@ -1,0 +1,41 @@
+services:
+
+  db:
+    image: mariadb:10.11
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpasswort
+      MYSQL_DATABASE: laptop_konfigurator
+      MYSQL_USER: benutzer
+      MYSQL_PASSWORD: benutzerpasswort
+    volumes:
+      - ./app/initdb:/docker-entrypoint-initdb.d
+      - db_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    restart: always
+    environment:
+      PMA_HOST: db
+      PMA_USER: root
+      PMA_PASSWORD: rootpasswort
+    ports:
+      - "8081:80"
+    depends_on:
+      - db
+
+  webserver:
+    build: .
+    restart: always
+    volumes:
+      - ./app:/var/www/html
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+volumes:
+  db_data:
+

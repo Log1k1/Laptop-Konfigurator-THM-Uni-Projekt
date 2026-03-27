@@ -1,0 +1,134 @@
+/**
+ * DASHBOARD.CSS - Geschützte Startseite (dashboard.php)
+ * 
+ * Wird geladen durch: dashboard.php + navbar.css + base.css
+ * Abhängigkeiten: base.css (für CSS-Variablen)
+ * 
+ * HTML-Struktur:
+ * - .content (Main-Container)
+ * - .info-section (Willkommens-Text)
+ * - .top-boxes (2er-Box Layout: Office & Gaming)
+ * - .big-box (Konfigurator-Box)
+ * - .box (Allgemeine Box für Links)
+ */
+
+body {
+    padding-top: 90px;
+}
+
+/* ─── Main-Content Container ──────────────────────────────────────────────────────────────── */
+
+.content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* ─── Info-Sektion (Willkommens-Text) ──────────────────────────────────────────────────── */
+
+.info-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--color-bg-white);
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 40px;
+    box-shadow: var(--shadow-lg);
+    gap: 40px;
+}
+
+.info-text {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.info-text h2 {
+    margin-top: 0;
+    font-size: 26px;
+    color: var(--color-text-dark);
+}
+
+.info-text p {
+    font-size: 16px;
+    color: var(--color-text-medium);
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* ─── Box Allgemein (verwendet für Office, Gaming, Konfigurator) ───────────────────────── */
+.box {
+    background: var(--color-bg-white);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+    transition: 0.25s ease;
+    color: var(--color-text-dark);
+    text-decoration: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.box h3 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.box p {
+    font-size: 16px;
+    margin-top: 10px;
+    color: var(--color-text-medium);
+}
+
+
+/* ─── Icons in Boxen ──────────────────────────────────────────────────────────────────────── */
+.icon-office {
+    width: 100px;
+    height: auto;
+    margin: 10px auto;
+    display: block;
+}
+
+.icon-gaming {
+    width: 80px;
+    height: auto;
+    margin: 15px auto;
+    display: block;
+}
+
+.icon-config {
+    width: 80px;
+    height: auto;
+    margin: 15px auto;
+    display: block;
+}
+
+
+/* ─── Top-Boxen Layout (2er-Grid: Office & Gaming) ────────────────────────────────────────── */
+.top-boxes {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    gap: 25px;
+}
+
+.small-box {
+    width: 48%;
+    height: 180px;
+}
+
+.big-box {
+    width: 95%;
+    height: 250px;
+    margin: 0 auto;
+}

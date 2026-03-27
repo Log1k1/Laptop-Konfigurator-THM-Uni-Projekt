@@ -1,0 +1,231 @@
+/* KAUF.CSS - Kaufseite / Checkout */
+
+/* SEITEN-LAYOUT */
+
+body {
+    padding-top: 90px;
+}
+
+.purchase-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* CHECKOUT-KARTE */
+
+.purchase-card {
+    background: var(--color-bg-white);
+    padding: 40px;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* TEXTFORMAT & ÜBERSCHRIFTEN */
+
+.eyebrow {
+    margin: 0 0 8px 0;
+    color: var(--color-primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.8rem;
+}
+
+.purchase-card h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2rem;
+    color: var(--color-text-dark);
+}
+
+.subtitle {
+    margin: 0 0 20px 0;
+    color: var(--color-text-medium);
+    font-size: 1.05rem;
+}
+
+.info-text {
+    margin: 0;
+    color: var(--color-text-medium);
+    line-height: 1.7;
+}
+
+/* ABSCHNITTE & TITEL */
+
+.section-title {
+    margin: 28px 0 14px 0;
+    font-size: 1.15rem;
+    color: var(--color-text-dark);
+}
+
+/* PREISBOXEN GRID */
+
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 18px 0 8px 0;
+}
+
+.price-box {
+    background: #f7f2ff;
+    border: 1px solid #e7dbff;
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.price-box span {
+    color: #5f4b7c;
+    font-size: 0.9rem;
+}
+
+.price-box strong {
+    color: #2d1b45;
+    font-size: 1.1rem;
+}
+
+.price-box-total {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.price-box-total span,
+.price-box-total strong {
+    color: var(--color-bg-white);
+}
+
+/* KOMPONENTENLISTE (DETAILTABELLE) */
+
+.component-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border: 1px solid #ece4ff;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.component-list li {
+    display: grid;
+    grid-template-columns: 1.2fr 1.5fr auto;
+    gap: 12px;
+    align-items: center;
+    padding: 12px 14px;
+    background: var(--color-bg-white);
+    border-bottom: 1px solid #f0ebff;
+}
+
+.component-list li:last-child {
+    border-bottom: none;
+}
+
+.component-label {
+    color: #43355c;
+    font-weight: var(--font-weight-semibold);
+}
+
+.component-value {
+    color: #3b3b3b;
+}
+
+.component-price {
+    color: #5b2fad;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* HILFSKLASSEN */
+
+.hidden {
+    display: none;
+}
+
+.hint {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-medium);
+}
+
+/* RABATTCODE-EINGABE */
+
+.discount-box {
+    margin-top: 20px;
+    padding: 14px;
+    border: 1px solid #ece4ff;
+    border-radius: var(--radius-md);
+    background: #fcfaff;
+}
+
+.discount-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: var(--font-weight-semibold);
+    color: #43355c;
+}
+
+.discount-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.discount-row input {
+    flex: 1;
+    padding: 11px 12px;
+    border: 1px solid #cfbfff;
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+}
+
+.discount-btn {
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* BESTELLZEILE & AKTIONEN */
+
+.order-row {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.action-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+
+/* RESPONSIVE LAYOUT                                                                    */
+
+
+@media (max-width: 768px) {
+    .purchase-card {
+        padding: 28px 22px;
+    }
+
+    .purchase-card h1 {
+        font-size: 1.8rem;
+    }
+
+    .action-row {
+        flex-direction: column;
+    }
+
+    .discount-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .component-list li {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}

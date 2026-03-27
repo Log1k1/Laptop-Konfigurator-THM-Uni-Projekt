@@ -1,0 +1,141 @@
+/* OFFERS-COMMON.CSS - Gemeinsame Angebots-Seiten Styles */
+
+/* Seiten-Container */
+
+body {
+    padding-top: 60px;
+}
+
+.content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Header / Titel-Bereich */
+
+.header-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header-section h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin: 0 0 10px 0;
+}
+
+.header-section .subtitle {
+    font-size: 1rem;
+    color: var(--color-text-medium);
+    margin: 0;
+}
+
+/* Angebots-Grid & Karten */
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+/* Einzelne Angebots-Karte (Angebote, Gaming, Office) */
+.offer-card {
+    background: var(--color-bg-white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Angebots-Kopf (Farbprofile aus colors.css) */
+
+.offer-header {
+    padding: 25px 20px;
+    text-align: center;
+    color: white;
+}
+
+.offer-header h2 {
+    margin: 0 0 5px 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-header .tagline {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Preisbereich */
+
+.offer-price {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+/* Komponenten-Spezifikationen */
+
+.offer-specs {
+    padding: 20px 25px;
+}
+
+.offer-specs--fixed {
+    min-height: 150px;
+}
+
+.offer-specs ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.offer-specs li {
+    padding: 8px 0;
+    color: var(--color-text-medium);
+    font-size: 0.95rem;
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.offer-specs li:last-child {
+    border-bottom: none;
+}
+
+/* Button in Karte */
+
+.offer-button {
+    display: block;
+    margin: 0 20px 20px 20px;
+}
+
+/* ─── Responsive Layout ───────────────────────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+    .header-section h1 {
+        font-size: 1.8rem;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .price {
+        font-size: 1.6rem;
+    }
+}

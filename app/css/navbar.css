@@ -1,0 +1,88 @@
+/**
+ * NAVBAR.CSS - Gemeinsame Navigation (Header-Bar)
+ * 
+ * Wird geladen auf ALLEN Seiten (außer Login & Registrierung)
+ * Abhängigkeiten: base.css (für CSS-Variablen)
+ * 
+ * Wird verwendet auf:
+ * - dashboard.php
+ * - konfigurator.php
+ * - kauf.php
+ * - angebote.php, gaminglaptop.php, officelaptop.php (über includes/offers_page.php)
+ * - ueberuns.php, kontaktsupport.php, etc.
+ * 
+ * HTML:
+ * - .navbar (Header)
+ * - .logo (Firmenlogo)
+ * - .nav-links (Zentrale Navigation)
+ * - .user-area (Logout-Button)
+ */
+
+html {
+    scrollbar-gutter: stable;
+}
+
+.navbar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    color: var(--color-bg-white);
+    top: 0;
+    z-index: 1000;
+}
+
+/* Firmenlogo */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+}
+
+.logo img {
+    display: block;
+    height: 40px;
+    width: auto;
+}
+
+/* Zentrale Navigations-Links (Über uns, Angebote, Kontakt, Logout) */
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a,
+.auth-link {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.auth-link:hover {
+    opacity: 0.8;
+}
+
+/* Benutzer-Bereich (Login/Logout) */
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+

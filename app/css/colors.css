@@ -1,0 +1,53 @@
+
+/* COLORS.CSS - Zentrale Farbprofile und Farbpaletten */
+
+/* ANGEBOTE-SEITE - Berufs-Kategorien */
+
+/* Student: Lila-Magenta Gradient */
+.offer-header.student {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Developer: Grün-Dunkelblau Gradient */
+.offer-header.developer {
+    background: linear-gradient(135deg, #34e89e, #0f3443);
+}
+
+/* Creative: Rosa-Gelb Gradient (warm & vibrant) */
+.offer-header.creative {
+    background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+
+
+/* GAMING-LAPTOPS - Performance-Tiers */
+.offer-header.gaming-starter {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Gaming Plus: Grün-Dunkelblau Gradient (Mid-Tier) */
+.offer-header.gaming-plus {
+    background: linear-gradient(135deg, #34e89e, #0f3443);
+}
+
+/* Gaming Pro: Cyan-Hellblau Gradient (High-End) */
+.offer-header.gaming-pro {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+
+
+/* OFFICE-LAPTOPS - Produktivitäts-Tiers */
+.offer-header.office-starter {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Office Plus: Grün-Dunkelblau Gradient (Professional) */
+.offer-header.office-plus {
+    background: linear-gradient(135deg, #34e89e, #0f3443);
+}
+
+/* Office Pro: Cyan-Hellblau Gradient (Enterprise) */
+.offer-header.office-pro {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
